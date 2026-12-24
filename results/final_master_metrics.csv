@@ -1,0 +1,9 @@
+Model,Thr,Acc,Prec,Recall,F1,F2,PR_AUC,ROC_AUC,FN,FP
+Before: Baseline ResNet-50 (default),0.5,0.9585,0.8846,0.705,0.7846,0.7348,0.8549,0.9461,77,24
+Before: Baseline MobileNetV2 (default),0.5,0.9544,0.8641,0.682,0.7623,0.712,0.8446,0.9473,83,28
+"Before: Baseline Ensemble (a=0.65, def)",0.5,0.9593,0.8971,0.7011,0.7871,0.7332,0.8699,0.9605,78,21
+Baseline Ensemble + PostProc (opt-F1),0.44,0.9606,0.891,0.7203,0.7966,0.749,0.869,0.9585,73,23
+Baseline Ensemble + PostProc (opt-F2),0.11,0.9421,0.6875,0.8429,0.7573,0.8065,0.869,0.9585,41,100
+"DIP-Shadow-Focal Ensemble (a=0.60, def)",0.5,0.9486,0.7595,0.7625,0.761,0.7619,0.8502,0.9509,62,63
+"After: Hybrid Ensemble (w=0.85, opt-F1)",0.33,0.961,0.8458,0.7778,0.8104,0.7905,0.8706,0.9614,58,37
+"After: Hybrid Ensemble (w=0.85, opt-F2)",0.09,0.9199,0.5846,0.8736,0.7005,0.795,0.8706,0.9614,33,162

@@ -1,0 +1,4 @@
+Stage,Mean_RMS_Contrast,Mean_Shannon_Entropy
+Original RGB,23.574,6.27
+Bilateral (d=5),22.196,6.107
+Bilateral + CLAHE (LAB),38.047,7.092

@@ -1,0 +1,5 @@
+Model,Train_Min,Size_MB,GPU_Latency_ms
+Baseline_ResNet50,8.56,89.99,7.38
+Baseline_MobileNetV2,6.52,8.73,6.42
+Proposed_ResNet50,11.59,89.99,7.47
+Proposed_MobileNetV2,11.56,8.73,6.72
